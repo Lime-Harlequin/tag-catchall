@@ -1,0 +1,13 @@
+[Unit]
+Description=Stalwart Alias Rewriting MTA Hook
+After=network.target
+
+[Service]
+Type=simple
+User=nobody
+ExecStart=/usr/bin/python3 /usr/local/bin/alias_hook.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
