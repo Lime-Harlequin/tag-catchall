@@ -72,6 +72,13 @@ Login as the system administrator
 
 ## Step 4: Install & Configure the Outbound Python MTA Hook (`alias_hook.py`)
 
+Make sure python is installed, (on ubuntu)
+```bash
+sudo apt update
+sudo apt install python3 python3-pip python3-venv
+python3 --version
+```
+
 1. Save `alias_hook.py`
 Save alias_hook.py to `/usr/local/bin/alias_hook.py` and set `TARGET_ACCOUNT`, `TARGET_DOMAIN`, `PORT`, and `BEARER_TOKEN` in the configuration block at the top.
 
